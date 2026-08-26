@@ -45,7 +45,7 @@ const techFocus = [
 
 export default function ShippingSection() {
   return (
-    <section className="relative w-full bg-[#030712] py-20 overflow-hidden flex flex-col items-center">
+    <section id="shipping" className="relative w-full bg-[#030712] py-20 overflow-hidden flex flex-col items-center">
       {/* Subtle top border gradient */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-[#22c55e] to-transparent opacity-50" />
       
@@ -57,10 +57,10 @@ export default function ShippingSection() {
         className="text-center z-10 w-full px-8 mb-12"
       >
         <div className="font-mono text-accent-blue text-sm mb-4">
-          // currently shipping
+          {'// currently shipping'}
         </div>
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
-          What I'm Building Now
+          What I&apos;m Building Now
         </h2>
         <p className="text-[#94a3b8] text-sm">
           Real-time look at my active work
@@ -76,7 +76,7 @@ export default function ShippingSection() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, staggerChildren: 0.1 }}
-          className="flex flex-col gap-3"
+          className="flex flex-col gap-3 md:col-span-1 lg:col-span-1"
         >
           {/* TOP STATUS BAR CARD */}
           <div 
@@ -187,7 +187,7 @@ export default function ShippingSection() {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="flex flex-col gap-6"
+          className="flex flex-col gap-6 md:col-span-1 lg:col-span-1"
         >
           <div 
             className="p-6 rounded-2xl h-full flex flex-col"
@@ -204,14 +204,14 @@ export default function ShippingSection() {
                 <span className="text-white font-semibold">GitHub Activity</span>
               </div>
               <span className="text-[#94a3b8] font-mono text-[0.8rem]">
-                @tarshitgupta
+                @heytarshitgupta
               </span>
             </div>
 
             <div className="w-full flex-1 flex flex-col justify-center items-center overflow-hidden mb-6">
               {/* Replace tarshitgupta with actual GitHub username below */}
               <img
-                src="https://ghchart.rshah.org/38bdf8/tarshitgupta"
+                src="https://ghchart.rshah.org/38bdf8/heytarshitgupta"
                 alt="GitHub Contribution Chart"
                 style={{ width: '100%', borderRadius: '8px', opacity: 0.85, objectFit: 'contain' }}
               />
@@ -242,7 +242,7 @@ export default function ShippingSection() {
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.15 }}
-          className="flex flex-col gap-6"
+          className="flex flex-col gap-6 md:col-span-2 lg:col-span-1"
         >
           <div 
             className="p-6 rounded-2xl flex-1 flex flex-col"
@@ -256,7 +256,7 @@ export default function ShippingSection() {
                 <span>🎯</span> Current Focus
               </h3>
               <p className="text-[#94a3b8] text-[0.8rem] mt-1">
-                Skills I'm leveling up
+                Skills I&apos;m leveling up
               </p>
             </div>
 
@@ -290,7 +290,7 @@ export default function ShippingSection() {
               }}
             >
               <p className="text-[#94a3b8] italic text-[0.88rem] leading-relaxed">
-                "Learning by shipping real things, not just tutorials."
+                &quot;Learning by shipping real things, not just tutorials.&quot;
               </p>
               <p className="text-[#64748b] text-[0.75rem] font-medium mt-2 text-right">
                 — Tarshit

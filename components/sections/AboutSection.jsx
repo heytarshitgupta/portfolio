@@ -31,7 +31,7 @@ const stack = [
 
 export default function AboutSection() {
   return (
-    <section className="relative w-full bg-[#030712] py-24 overflow-hidden">
+    <section id="about" className="relative w-full bg-[#030712] py-24 overflow-hidden">
       {/* Subtle top border gradient */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-accent-blue to-transparent opacity-50" />
       
@@ -47,7 +47,7 @@ export default function AboutSection() {
             className="flex-1"
           >
             <div className="font-mono text-accent-blue text-sm mb-4">
-              // about me
+              {'// about me'}
             </div>
             <h2 className="text-4xl md:text-5xl font-bold text-white mb-8">
               More Than Just Code
@@ -55,17 +55,17 @@ export default function AboutSection() {
             
             <div className="space-y-6 text-[#94a3b8] text-base leading-[1.8]">
               <p>
-                I'm Tarshit, a Computer Science student at Chitkara University, Punjab. 
-                I've been building full-stack and cross-platform products since early 2025 — 
+                I&apos;m Tarshit, a Computer Science student at Chitkara University, Punjab. 
+                I&apos;ve been building full-stack and cross-platform products since early 2025 — 
                 learning by shipping real things, not just tutorials.
               </p>
               <p>
                 I work across Flutter, Next.js, Vue, Node.js, and Python — whatever the 
-                problem needs. I've delivered freelance client websites and built products 
+                problem needs. I&apos;ve delivered freelance client websites and built products 
                 like SafeCircle, VakalatNama, MeriMaa, and HostelHive from scratch.
               </p>
               <p>
-                Outside of code — I'm into fitness (3 years of lifting), love pranks with 
+                Outside of code — I&apos;m into fitness (3 years of lifting), love pranks with 
                 friends, and believe the best ideas come from real-world problems.
               </p>
             </div>

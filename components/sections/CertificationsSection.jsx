@@ -74,7 +74,7 @@ export default function CertificationsSection() {
   }
 
   return (
-    <section className="relative w-full bg-[#030712] py-20 overflow-hidden flex flex-col items-center">
+    <section id="certifications" className="relative w-full bg-[#030712] py-20 overflow-hidden flex flex-col items-center">
       {/* Subtle top border gradient */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-[#a78bfa] to-transparent opacity-50" />
       
@@ -86,7 +86,7 @@ export default function CertificationsSection() {
         className="text-center z-10 w-full px-8 mb-12"
       >
         <div className="font-mono text-accent-blue text-sm mb-4">
-          // achievements
+          {'// achievements'}
         </div>
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
           My Certifications
@@ -135,7 +135,7 @@ export default function CertificationsSection() {
                   {/* DRAWER HANDLE */}
                   <div 
                     onClick={() => toggleDrawer(drawer.id)}
-                    className="flex justify-between items-center px-6 py-4 cursor-pointer transition-all duration-200"
+                    className="flex justify-between items-center px-6 py-4 min-h-[56px] cursor-pointer transition-all duration-200"
                     style={{
                       background: 'linear-gradient(135deg, #1a2035, #222d42)',
                       border: `1px solid ${isOpen ? `${drawer.color}99` : 'rgba(255,255,255,0.08)'}`,
@@ -234,7 +234,7 @@ export default function CertificationsSection() {
                               initial={{ opacity: 0, y: 10 }}
                               animate={{ opacity: 1, y: 0 }}
                               transition={{ duration: 0.3, delay: 0.08 * index }}
-                              className="w-[200px] flex-shrink-0 mr-4 relative group transition-transform duration-200"
+                              className="w-[160px] md:w-[200px] flex-shrink-0 mr-4 relative group transition-transform duration-200"
                               style={{
                                 background: 'rgba(255,255,255,0.03)',
                                 border: '1px solid rgba(255,255,255,0.08)',

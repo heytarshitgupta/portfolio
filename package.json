@@ -11,6 +11,7 @@
   "dependencies": {
     "@react-three/drei": "^9.122.0",
     "@react-three/fiber": "^8.18.0",
+    "critters": "^0.0.23",
     "framer-motion": "^13.1.1",
     "gsap": "^3.15.0",
     "leva": "^0.10.1",

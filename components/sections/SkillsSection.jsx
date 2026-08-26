@@ -40,7 +40,7 @@ export default function SkillsSection() {
   }
 
   return (
-    <section className="relative w-full min-h-screen bg-[#030712] py-20 overflow-hidden flex flex-col">
+    <section id="skills" className="relative w-full bg-[#030712] pt-20 pb-12 overflow-hidden flex flex-col">
       <div className="max-w-7xl mx-auto px-8 w-full z-10 flex flex-col items-center">
         <motion.div
           initial={{ opacity: 0, y: -20 }}
@@ -50,7 +50,7 @@ export default function SkillsSection() {
           className="text-center"
         >
           <div className="font-mono text-accent-blue text-sm mb-4">
-            // skills
+            {'// skills'}
           </div>
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
             My Universe of Skills
@@ -62,7 +62,7 @@ export default function SkillsSection() {
       </div>
 
       {/* 3D Solar System (Desktop) */}
-      <div className="hidden md:block w-full flex-1 relative mt-4 z-0">
+      <div className="hidden md:block w-full h-[650px] relative mt-4 z-0">
         <SolarSystemScene />
       </div>
 
@@ -95,12 +95,12 @@ export default function SkillsSection() {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4, delay: 0.1 * index }}
-            className="bg-white/5 backdrop-blur-md rounded-xl overflow-hidden transition-all duration-300"
+            className="bg-white/5 backdrop-blur-md rounded-xl overflow-hidden transition-all duration-300 w-full"
             style={{ borderLeft: `4px solid ${planet.color}` }}
           >
             <button 
               onClick={() => toggleCard(planet.name)}
-              className="w-full px-6 py-4 flex justify-between items-center text-left focus:outline-none"
+              className="w-full min-h-[48px] px-6 py-4 flex justify-between items-center text-left focus:outline-none"
             >
               <h3 className="text-lg font-bold text-white">{planet.name}</h3>
               <span className="text-[#94a3b8] text-xl font-light">

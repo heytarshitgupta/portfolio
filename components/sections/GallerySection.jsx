@@ -38,7 +38,6 @@ export default function GallerySection() {
   
   const scrollRef = useRef(null)
 
-  // Handle escape key to close lightbox
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') {
@@ -49,7 +48,6 @@ export default function GallerySection() {
     return () => window.removeEventListener('keydown', handleKeyDown)
   }, [])
 
-  // Drag to scroll logic
   const handleMouseDown = (e) => {
     if (!scrollRef.current) return
     setIsDragging(true)
@@ -69,18 +67,16 @@ export default function GallerySection() {
     if (!isDragging || !scrollRef.current) return
     e.preventDefault()
     const x = e.pageX - scrollRef.current.offsetLeft
-    const walk = (x - startX) * 1.5 // Scroll-fast
+    const walk = (x - startX) * 1.5 
     scrollRef.current.scrollLeft = scrollLeft - walk
   }
 
   const handlePhotoClick = (item, e) => {
-    // Basic click handler. 
-    // In a production app, we might prevent click if distance dragged > threshold.
     setSelectedPhoto(item)
   }
 
   return (
-    <section className="relative w-full bg-[#030712] pt-20 pb-12 overflow-hidden flex flex-col items-center">
+    <section id="gallery" className="relative w-full bg-[#030712] pt-20 pb-12 overflow-hidden flex flex-col items-center">
       {/* Subtle top border gradient */}
       <div className="absolute top-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-accent-blue to-transparent opacity-50" />
       
@@ -92,7 +88,7 @@ export default function GallerySection() {
         className="text-center z-10 w-full px-8"
       >
         <div className="font-mono text-accent-blue text-sm mb-4">
-          // life beyond code
+          {'// life beyond code'}
         </div>
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">
           A Glimpse Into My World
@@ -112,14 +108,11 @@ export default function GallerySection() {
         onMouseUp={handleMouseUp}
         onMouseMove={handleMouseMove}
       >
-        {/* Style block for hiding webkit scrollbar specifically */}
         <style dangerouslySetInnerHTML={{__html: `
-          .no-scrollbar::-webkit-scrollbar {
-            display: none;
-          }
+          .no-scrollbar::-webkit-scrollbar { display: none; }
         `}} />
         
-        <div className="flex items-center gap-10 py-12 px-16 min-w-max w-max mx-auto">
+        <div className="flex items-center gap-6 md:gap-10 py-12 px-8 md:px-16 min-w-max w-max mx-auto">
           {galleryItems.map((item, index) => (
             <motion.div
               key={item.id}
@@ -128,9 +121,8 @@ export default function GallerySection() {
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: 0.1 * index }}
               onClick={(e) => handlePhotoClick(item, e)}
-              className="relative flex-shrink-0 group transition-all duration-300 ease-out"
+              className="relative flex-shrink-0 group transition-all duration-300 ease-out w-[170px] md:w-[220px]"
               style={{
-                width: '220px',
                 backgroundColor: '#f8f4ef',
                 padding: '12px 12px 40px 12px',
                 borderRadius: '4px',
@@ -149,14 +141,13 @@ export default function GallerySection() {
               }}
             >
               <div className="w-full aspect-square bg-[#2a2a2a] relative overflow-hidden flex items-center justify-center pointer-events-none">
-                {/* Fallback emoji behind the image */}
-                <span className="absolute text-4xl">📷</span>
+                <span className="absolute text-3xl md:text-4xl">📷</span>
                 <img 
                   src={item.image} 
                   alt={item.caption}
                   className="w-full h-full object-cover relative z-10"
                   onError={(e) => {
-                    e.currentTarget.style.display = 'none'; // Hide broken image to show emoji
+                    e.currentTarget.style.display = 'none';
                   }}
                   draggable={false}
                 />
@@ -196,7 +187,7 @@ export default function GallerySection() {
             className="fixed inset-0 z-[1000] bg-black/95 flex flex-col items-center justify-center p-4"
           >
             <button 
-              className="fixed top-8 right-8 w-11 h-11 bg-white/10 hover:bg-white/20 text-white rounded-full flex items-center justify-center text-xl transition-colors z-[1010]"
+              className="fixed top-6 right-6 md:top-8 md:right-8 w-[52px] h-[52px] bg-white/10 hover:bg-white/20 text-white rounded-full flex items-center justify-center text-xl transition-colors z-[1010]"
               onClick={(e) => {
                 e.stopPropagation()
                 setSelectedPhoto(null)
@@ -210,13 +201,13 @@ export default function GallerySection() {
               animate={{ scale: 1 }}
               exit={{ scale: 0.8 }}
               transition={{ type: 'spring', damping: 25, stiffness: 300 }}
-              className="relative max-w-[80vw] max-h-[80vh] flex flex-col items-center"
-              onClick={(e) => e.stopPropagation()} // Prevent click inside from closing
+              className="relative max-w-[95vw] max-h-[70vh] flex flex-col items-center"
+              onClick={(e) => e.stopPropagation()}
             >
               <img 
                 src={selectedPhoto.image} 
                 alt={selectedPhoto.caption}
-                className="max-w-[80vw] max-h-[75vh] object-contain shadow-2xl rounded-sm"
+                className="max-w-[95vw] max-h-[70vh] object-contain shadow-2xl rounded-sm"
                 onError={(e) => {
                   e.currentTarget.style.display = 'none';
                 }}

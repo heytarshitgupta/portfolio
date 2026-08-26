@@ -47,10 +47,10 @@ Tools     → Git, Vercel, Figma, ESP32, Arduino`,
 
   contact: {
     output: `Email    → tarshit@example.com
-GitHub   → github.com/tarshitgupta
-LinkedIn → linkedin.com/in/tarshitgupta
-Location → Punjab, India
-(Update these in Terminal.jsx)`,
+GitHub   → https://github.com/heytarshitgupta
+LinkedIn → https://www.linkedin.com/in/tarshit-gupta-3850862b4/
+Instagram→ https://www.instagram.com/guptatarshit/
+Location → Punjab, India`,
     color: "#38bdf8"
   },
 
@@ -67,10 +67,9 @@ Location → Punjab, India
   },
 
   social: {
-    output: `GitHub   → github.com/tarshitgupta
-LinkedIn → linkedin.com/in/tarshitgupta
-Twitter  → @tarshitgupta
-(Update these in Terminal.jsx)`,
+    output: `GitHub   → https://github.com/heytarshitgupta
+LinkedIn → https://www.linkedin.com/in/tarshit-gupta-3850862b4/
+Instagram→ https://www.instagram.com/guptatarshit/`,
     color: "#fb923c"
   },
 
@@ -228,10 +227,10 @@ Press \` or Escape to close.`,
               animate={{ y: 0, opacity: 1 }}
               exit={{ y: 420, opacity: 0 }}
               transition={{ type: "spring", damping: 28, stiffness: 300 }}
-              className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[860px] h-[420px] z-[999]"
+              className="fixed bottom-0 left-1/2 -translate-x-1/2 w-full h-[60vh] md:w-[860px] md:h-[420px] z-[999]"
             >
               {/* TERMINAL WINDOW CHROME */}
-              <div className="h-[36px] bg-[#1a1f2e] rounded-t-xl flex items-center justify-between px-4">
+              <div className="h-[36px] bg-[#1a1f2e] rounded-t-[20px] md:rounded-t-xl flex items-center justify-between px-4">
                 <div className="flex items-center gap-1.5">
                   <button 
                     onClick={() => setIsOpen(false)}
@@ -250,7 +249,7 @@ Press \` or Escape to close.`,
 
               {/* TERMINAL BODY */}
               <div 
-                className="h-[calc(420px-36px)] bg-[#0d1117] border border-white/10 border-t-0 rounded-b-xl overflow-y-auto p-4 no-scrollbar font-mono text-[0.82rem]"
+                className="h-[calc(60vh-36px)] md:h-[calc(420px-36px)] bg-[#0d1117] border border-white/10 border-t-0 rounded-b-[20px] md:rounded-b-xl overflow-y-auto p-4 no-scrollbar font-mono text-[0.75rem] md:text-[0.82rem]"
               >
                 <style dangerouslySetInnerHTML={{__html: `
                   .no-scrollbar::-webkit-scrollbar { display: none; }
